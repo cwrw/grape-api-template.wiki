@@ -1,1 +1,1 @@
-Welcome to the grape-api-template wiki!
+Welcome to the grape-api-template wiki
